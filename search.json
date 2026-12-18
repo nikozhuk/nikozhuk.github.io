@@ -226,28 +226,28 @@
   {
     "objectID": "about_ml.html",
     "href": "about_ml.html",
-    "title": "More about ML",
+    "title": "More about my work",
     "section": "",
     "text": "Machine learning practioner with 8+ years of building and shipping production ML models from document processing pipelines, computer vision models to reinforcement learning solutions for enterprise clients.\nResearch background in graph ML at the German Research Center for Artificial Intelligence (DFKI).\nI obtained Diploma in Mathematical Modeling and Information Systems (at faculty of mathematics) at Immanuel Kant Baltic Federal University and Master of Science in Business Informatics (machine learning and science specialisation) at University of Saarland."
   },
   {
     "objectID": "about_ml.html#research-projects",
     "href": "about_ml.html#research-projects",
-    "title": "More about ML",
+    "title": "More about my work",
     "section": "Research projects:",
     "text": "Research projects:\n\nGraph ML for physical simulations. Developed a GNN-based model for prediction the thermodynamic effects within a metal plate during the laser cutting process, to reduce the computational costs of classical FEMs.\nMechanistic intepretability (as independent researcher). SAEs dilution of geometrical structure for temporal representations. Comparison of PCA-subspace and SAE-latent causal interventions in Gemma 2 2B (post).\nmodel-based prediction (anomaly detection) for Smart Factories.\nmedical image analysis and semantic dialogue system"
   },
   {
     "objectID": "about_ml.html#other-projects",
     "href": "about_ml.html#other-projects",
-    "title": "More about ML",
+    "title": "More about my work",
     "section": "Other projects:",
     "text": "Other projects:\n\nVoice-controlled educational hardware toy that teaches children to interact with LLMs (STT/TTS). Created evaluation framework to benchmark and select the 20+ model providers and configurations on output quality, cost and latency. plaicube.ai\nFully offline rehabilitation assistant for patients after ischemic stroke. Local open-weight model deployment of Gemma 4 E2B on Raspberry Pi. post\nVideo-indexing system for table tennis coaches. Created an ML-pipeline for action classification in video (transformer-based model ensembles).\nComputer vision system for vehicles. Won second prize in Valeo Innovation Challenge 2015. post"
   },
   {
     "objectID": "about_ml.html#industry-projects",
     "href": "about_ml.html#industry-projects",
-    "title": "More about ML",
+    "title": "More about my work",
     "section": "Industry projects:",
     "text": "Industry projects:\n\nSoftware that finds the most cost-effective industrial network device setup. Co-developed topology optimisation method (AlphaZero-style RL and classical DL).\nDocument processing system. Full deployment life cycle of the system across documents types and enterprise use cases. Developed and deployed modules of the system: NLP (text extraction, text classification, topic modelling) and CV (custom CNNs, YOLO). Evaluated models.\nApplication of Synthetic Control Method fore retrospective validation of organic food-retailer’s decisions in Germany, Austria and Switzerland.\n\nI work mainly on linux with Python and pyTorch."
   },
