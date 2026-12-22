@@ -242,7 +242,7 @@
     "href": "about_ml.html#other-projects",
     "title": "More about my work",
     "section": "Other projects:",
-    "text": "Other projects:\n\nVoice-controlled educational hardware toy that teaches children to interact with LLMs (STT/TTS). Created evaluation framework to benchmark and select the 20+ model providers and configurations on output quality, cost and latency. plaicube.ai\nFully offline rehabilitation assistant for patients after ischemic stroke. Local open-weight model deployment of Gemma 4 E2B on Raspberry Pi. post\nVideo-indexing system for table tennis coaches. Created an ML-pipeline for action classification in video (transformer-based model ensembles).\nComputer vision system for vehicles. Won second prize in Valeo Innovation Challenge 2015. post"
+    "text": "Other projects:\n\nFully offline rehabilitation assistant for patients after ischemic stroke. Local open-weight model deployment of Gemma 4 E2B on Raspberry Pi. post\nVideo-indexing system for table tennis coaches. Created an ML-pipeline for action classification in video (transformer-based model ensembles).\n\nVoice-controlled educational hardware toy that teaches children to interact with LLMs (STT/TTS). Created evaluation framework to benchmark and select the 20+ model providers and configurations on output quality, cost and latency. plaicube.ai\nComputer vision system for vehicles. Won second prize in Valeo Innovation Challenge 2015. post"
   },
   {
     "objectID": "about_ml.html#industry-projects",
@@ -277,7 +277,7 @@
     "href": "books.html#general",
     "title": "📚, ML, Graph ML",
     "section": "General",
-    "text": "General\n\nNonviolent Communication by Marshall Rosenberg\nLearn how to learn by Barbara Oakley\nThinking, Fast and Slow by Daniel Kahneman\nOn Intelligence by Jeff Hawkins\nOn Complexity by Edgar Morin\nA Mathematician’s Apology by G. H. Hardy\nWhat’s Whole in Whole Language in the 21st Century? by Ken Goodman\nWhen the Body Says No by Gabor Maté\nTiny Habits by BJ Fogg"
+    "text": "General\n\nNonviolent Communication by Marshall Rosenberg\nLearn how to learn by Barbara Oakley\nThinking, Fast and Slow by Daniel Kahneman\nOn Intelligence by Jeff Hawkins\nOn Complexity by Edgar Morin\nA Mathematician’s Apology by G. H. Hardy\nWhat’s Whole in Whole Language in the 21st Century? by Ken Goodman\nWhen the Body Says No by Gabor Maté\nTiny Habits by BJ Fogg\nThe Sense of Style by Steven Pinker\nHumor, Seriously by Jennifer Aaker and Naomi Bagdonas"
   },
   {
     "objectID": "books.html#computer-science-programming-languages",
