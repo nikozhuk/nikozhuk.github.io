@@ -214,35 +214,35 @@
     "href": "about_more.html",
     "title": "About more",
     "section": "",
-    "text": "I speak four languages every day : German, English, Czech and Russian.\nI love reading books.\nI love everything about idea- generation processes: TRIZ, lateral thinking, …\nI love travelling. Friends asked me to publish photos from my travel around the Europe since 2011… At some point I will start publishing my photo archives.\nHere I post photos of everyday moments.\nHere I tried adding music created by Suno AI to poems(in English, Czech, Ukrainian and Russian)."
+    "text": "I love languages and speak every day four: German, English, Czech and Russian.\nI love reading books.\nI love everything about idea- generation processes: TRIZ, lateral thinking, …\nI love travelling. At some point I will start publish photo archive from my travel in Europe 2011-2026 years.\nI love capture everyday photo-moments.\nI love various music.\nHere I tried to add music created by Suno AI to poems (in English, Czech, Ukrainian and Russian)."
   },
   {
     "objectID": "about.html",
     "href": "about.html",
     "title": "Hi, there 🤲",
     "section": "",
-    "text": "I’m human,\nfather,researcher, ml-engineer 💻, tt-trainer🏓, 🎨, and more\nwho did these projects\nby dancing with curiosity.\nLet’s talk"
+    "text": "I’m human, father, researcher, ml-engineer 💻, tt-trainer🏓, 🎨, and … who did these projects by dancing with curiosity. Let’s talk."
   },
   {
     "objectID": "about_ml.html",
     "href": "about_ml.html",
     "title": "More about my work",
     "section": "",
-    "text": "Machine learning practioner with 8+ years of building and shipping production ML models from document processing pipelines, computer vision models to reinforcement learning solutions for enterprise clients.\nResearch background in graph ML at the German Research Center for Artificial Intelligence (DFKI).\nI obtained Diploma in Mathematical Modeling and Information Systems (at faculty of mathematics) at Immanuel Kant Baltic Federal University and Master of Science in Business Informatics (machine learning and science specialisation) at University of Saarland."
+    "text": "Mathematician by training (Diploma in Mathematical Modeling and Information Systems at Immanuel Kant Baltic Federal University and Master of Science in Business Informatics at University of Saarland).\nResearch in graph ML at the German Research Center for Artificial Intelligence (DFKI).\nMachine learning practioner with 8+ years of building and shipping production ML models from document processing pipelines, computer vision models to reinforcement learning solutions for enterprise clients."
   },
   {
     "objectID": "about_ml.html#research-projects",
     "href": "about_ml.html#research-projects",
     "title": "More about my work",
     "section": "Research projects:",
-    "text": "Research projects:\n\nGraph ML for physical simulations. Developed a GNN-based model for prediction the thermodynamic effects within a metal plate during the laser cutting process, to reduce the computational costs of classical FEMs.\nMechanistic intepretability (as independent researcher). SAEs dilution of geometrical structure for temporal representations. Comparison of PCA-subspace and SAE-latent causal interventions in Gemma 2 2B (post).\nmodel-based prediction (anomaly detection) for Smart Factories.\nmedical image analysis and semantic dialogue system"
+    "text": "Research projects:\n\nGeometrical structure for temporal representations. Replicated Engels et al.’s finding of circular day-of-week representations in Gemma 2 2B and extended the analysis to tense and epistemic modality as part of application to the ML Alignment and Theory Scholars (MATS) program (post).\nGraph ML for physical simulations. Developed a GNN-based model for prediction the thermodynamic effects within a metal plate during the laser cutting process, to reduce the computational costs of classical FEMs.\nSemantic multimodal dialogue system for radiologists. Supported developement of medical RDF database.\nProcess models from natural-language medical guidelines. Supported research on generating process models from natural-language medical guidelines and linking them to a domain-specific ontology and presenting in a collaborative Semantic MediaWiki."
   },
   {
     "objectID": "about_ml.html#other-projects",
     "href": "about_ml.html#other-projects",
     "title": "More about my work",
     "section": "Other projects:",
-    "text": "Other projects:\n\nFully offline rehabilitation assistant for patients after ischemic stroke. Local open-weight model deployment of Gemma 4 E2B on Raspberry Pi. post\nVideo-indexing system for table tennis coaches. Created an ML-pipeline for action classification in video (transformer-based model ensembles).\n\nVoice-controlled educational hardware toy that teaches children to interact with LLMs (STT/TTS). Created evaluation framework to benchmark and select the 20+ model providers and configurations on output quality, cost and latency. plaicube.ai\nComputer vision system for vehicles. Won second prize in Valeo Innovation Challenge 2015. post"
+    "text": "Other projects:\n\nRehabilitation assistant for patients after ischemic stroke. post\nVideo-indexing system for table tennis coaches. Created an ML-pipeline for action classification in video.\nVoice-controlled safe educational hardware toy that teaches children to interact with LLMs. Created evaluation framework to benchmark and select the 20+ model providers and configurations on output quality, cost and latency. plaicube.ai\nComputer vision system for vehicles. Won second prize in Valeo Innovation Challenge 2015. post"
   },
   {
     "objectID": "about_ml.html#industry-projects",
