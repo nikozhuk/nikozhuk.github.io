@@ -249,7 +249,7 @@
     "href": "about_ml.html#industry-projects",
     "title": "More about my work",
     "section": "Industry projects:",
-    "text": "Industry projects:\n\nSoftware that finds the most cost-effective industrial network device setup. Co-developed topology optimisation method (AlphaZero-style RL and classical DL).\nDocument processing system. Full deployment life cycle of the system across documents types and enterprise use cases. Developed and deployed modules of the system: NLP (text extraction, text classification, topic modelling) and CV (custom CNNs, YOLO). Evaluated models.\nApplication of Synthetic Control Method fore retrospective validation of organic food-retailer’s decisions in Germany, Austria and Switzerland.\n\nI work mainly on linux with Python and pyTorch."
+    "text": "Industry projects:\n\nSoftware that finds the most cost-effective industrial network device setup. Co-developed ML-guided search and extension to AlphaZero-style self-play with MCTS and policy/value network.\nDocument processing system. Full deployment life cycle of the system across documents types and enterprise use cases. Developed and deployed modules of the system: NLP (text extraction, text classification, topic modelling) and CV (custom CNNs, YOLO). Evaluated models.\nApplication of Synthetic Control Method fore retrospective validation of organic food-retailer’s decisions in Germany, Austria and Switzerland.\n\nI work mainly on Linux with Python and pyTorch."
   },
   {
     "objectID": "books.html",
@@ -283,8 +283,8 @@
     "objectID": "books.html#computer-science-programming-languages",
     "href": "books.html#computer-science-programming-languages",
     "title": "📚, ML, Graph ML",
-    "section": "Computer Science (programming languages)",
-    "text": "Computer Science (programming languages)\n\nData Structures and Algorithms by Michael T. Goodrich, Roberto Tamassia, Michael H. Goldwasser\nClean Architecture by Robert C. Martin\nLearning Python by Mark Lutz\nFluent Python by Luciano Ramalho\nC Primer Plus by Stephen Prata"
+    "section": "Computer Science / programming languages",
+    "text": "Computer Science / programming languages\n\nData Structures and Algorithms by Michael T. Goodrich, Roberto Tamassia, Michael H. Goldwasser\nClean Architecture by Robert C. Martin\nLearning Python by Mark Lutz\nFluent Python by Luciano Ramalho\nC Primer Plus by Stephen Prata"
   },
   {
     "objectID": "books.html#data-science",
@@ -312,7 +312,7 @@
     "href": "books.html#business",
     "title": "📚, ML, Graph ML",
     "section": "Business",
-    "text": "Business\n\nGeneral\n\nSteve Jobs by Walter Isaacson\nHumor, Seriously by Jennifer Aaker and Naomi Bagdonas\nThe Mom Test by Rob Fitzpatrick\n\n\n\nStrategy\n\nZero to One by Peter Thiel\n\n\n\nManagement\n\nRadical Focus by Christina Wodtke\nThe Fearless Organization by Amy Edmondson\nHow to Lead in Data Science by Jike Chong and Yue Cathy Chang"
+    "text": "Business\n\nGeneral\n\nSteve Jobs by Walter Isaacson\nThe Mom Test by Rob Fitzpatrick\n\n\n\nStrategy\n\nZero to One by Peter Thiel\n\n\n\nManagement\n\nRadical Focus by Christina Wodtke\nThe Fearless Organization by Amy Edmondson\nHow to Lead in Data Science by Jike Chong and Yue Cathy Chang"
   },
   {
     "objectID": "pics.html",
